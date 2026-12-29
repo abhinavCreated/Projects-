@@ -1,6 +1,6 @@
 # Raising Basket Value Without Losing the Order
 **A Simulated Checkout A/B Test & Product Case Study for Quick Commerce**  
-*Dec 9, 2026 · @Abhinav*
+*Dec 9, 2026 · @abhinavCreated* : Abhinav Kotar
 
 > **Disclaimer:** All behavioral and funnel data in this project is synthetically generated (`seed = 2026`) for an independent product analytics portfolio project. It uses no proprietary Zepto data and makes no claims about Zepto's internal funnel. Publicly reported industry metrics are cited solely to motivate the experiment.
 
